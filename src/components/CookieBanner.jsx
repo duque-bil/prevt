@@ -2,8 +2,8 @@ import { useState, useEffect, useRef } from 'react'
 import PrivacyModal from './PrivacyModal'
 import './CookieBanner.css'
 
-const ACCEPT_URL = 'https://www.pt-inicioed.site/'
-const REJECT_URL = 'https://www.inicioed-pt.online/'
+const ACCEPT_URL = 'https://www.in-educ.site/'
+const REJECT_URL = 'https://www.in-educ.online/'
 
 export default function CookieBanner() {
   const [modalOpen, setModalOpen] = useState(false)
